@@ -7,7 +7,7 @@ This protocol defines the two types of messages:
 
 All the message are in JSON format.
 
-The Monitor-Car messages should be under “monitor_car” header.
+The Monitor-Car messages should be under "monitor_car" header.
 ```json
 {
     "monitor_car": {
@@ -17,7 +17,7 @@ The Monitor-Car messages should be under “monitor_car” header.
 }
 ```
 
-All the Car-Car messages should be under “car_car” attribute.
+All the Car-Car messages should be under "car_car" attribute.
 ```json
 {
     "car_car": {
@@ -50,6 +50,7 @@ A monitor unit can configure the car unit by sending the car settings message.
 ####Car commands:
 
 A monitor unit can send a command message to car unit. See the format below:
+```json
 {
     "monitor_car": {
         "command": {
@@ -58,10 +59,12 @@ A monitor unit can send a command message to car unit. See the format below:
         }
     }
 }
+```
 
 ####Batch processing:
 
-A car unit can process a series of jobs on iRobot without manual intervention. The batch processing message is under “Batch” header
+A car unit can process a series of jobs on iRobot without manual intervention. The batch processing message is under "Batch" header
+```json
 {
     "monitor_car": {
         "batch": {
@@ -69,23 +72,23 @@ A car unit can process a series of jobs on iRobot without manual intervention. T
         }
     }
 }
+```
 To send a batch script from the monitor unit to a car unit, a series messages will be sent.
-First of all, to start the batch processing messages transmission, a “start message” have to be sent. In the message, the “content” attribute is assigned “start” as value.
+First of all, to start the batch processing messages transmission, a "start message" have to be sent. In the message, the "content" attribute is assigned "start" as value.
 The following messages are the job messages. The format is presented below:
-
+```json
 {
-“monitor_car”:{
-......
-“batch”:{
-“content”:“job”
-“job”:{
-“action”:”forward”, “backward”, “pause” ......
-“arg1”:<value>
-“arg2”:<value>
-“time”:<value>
+    "monitor_car": {
+        "batch": {
+            "content": "job",
+            "job": {
+                "action": "forward,backward,pause......",
+                "arg1": "<value>",
+                "arg2": "<value>",
+                "time": "<value>"
+            }
+        }
+    }
 }
-}
-}
-}
-
-To end the batch message transmission, an “end message” have to be sent, which means the “content” value should be “end” in the “batch” section.
+```
+To end the batch message transmission, an "end message" have to be sent, which means the "content" value should be "end" in the "batch" section.
