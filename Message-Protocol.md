@@ -38,11 +38,13 @@ This section defines the message from Monitor Unit to Car unit. It includes the 
 A monitor unit can configure the car unit by sending the car settings message.
 ```json
 {
-    "monitor_car":{
-        "settings":{
-            "content":"to_safe_mode,to_full_mode,restart......" ,
-            "args":[]
-        }
+    "monitor_car": {
+        "settings": [
+            {
+                "content": "follow,lead,freestyle......",
+                "args": []
+            }
+        ]
     }
 }
 ```
