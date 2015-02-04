@@ -1,74 +1,73 @@
 # DSRC Message protocol:
 
 This protocol defines the two types of messages:
+
 1. Monitor-Car: Message transmitted between monitor unit and car unit.
-1. Car-Car: Message transmitted between car units.
+2. Car-Car: Message transmitted between car units.
 
 All the message are in JSON format.
+
 The Monitor-Car messages should be under “monitor_car” header.
+```json
 {
-“monitor_car”:{
-“source”: “<car_id>” or “monitor”, #Where is the message from
-“dest”: “<car_id>” or “Monitor”, #Where does the message go
-......
+    "monitor_car": {
+        "source": "<car_id> or monitor",
+        "dest": "<car_id> or Monitor",
+    }
 }
-}
+```
 
 All the Car-Car messages should be under “car_car” attribute.
+```json
 {
-“car_car”:{
-“source”: “<car_id>”, #Where is the message from
-“dest”: “<car_id>”, #Where does the message go
-......
+    "car_car": {
+        "source": "<car_id>",
+        "dest": "<car_id>"
+    }
 }
-}
+```
 
-Monitor_Car Type:
+## Monitor_Car Type:
 
-Monitor Unit to Car unit
+###Monitor Unit to Car unit
 
 This section defines the message from Monitor Unit to Car unit. It includes the following subsections: Car settings, Car commands and batch processing.
 
-Car settings:
+####Car settings:
 
 A monitor unit can configure the car unit by sending the car settings message.
+```json
 {
-“monitor_car”:{
-......
-“settings”:{
-“content”:”to_safe_mode”, “to_full_mode”, ”restart” ...... ,
-“args”:[
-......
-]
+    "monitor_car":{
+        "settings":{
+            "content":"to_safe_mode,to_full_mode,restart......" ,
+            "args":[]
+        }
+    }
 }
-}
-}
+```
 
-Car commands:
+####Car commands:
 
 A monitor unit can send a command message to car unit. See the format below:
 {
-“monitor_car”:{
-......
-“command”:{
-“content”:”to_safe_mode”, “to_full_mode”,”restart” ...... ,
-“args”:[
-......
-]
+    "monitor_car": {
+        "command": {
+            "content": "to_safe_mode,to_full_mode,restart......",
+            "args": []
+        }
+    }
 }
-}
-}
-Batch processing:
+
+####Batch processing:
 
 A car unit can process a series of jobs on iRobot without manual intervention. The batch processing message is under “Batch” header
 {
-“monitor_car”:{
-......
-“batch”:{
-“content”:”start”, “end” or “job”
-......
-}
-}
+    "monitor_car": {
+        "batch": {
+            "content": "start,end or job"
+        }
+    }
 }
 To send a batch script from the monitor unit to a car unit, a series messages will be sent.
 First of all, to start the batch processing messages transmission, a “start message” have to be sent. In the message, the “content” attribute is assigned “start” as value.
