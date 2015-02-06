@@ -82,8 +82,8 @@ The following messages are the job messages. The format is presented below:
         "batch": {
             "content": "job",
             "job": {
-                "task":{
-                    "action": "go,pause......",
+                "action":{
+                    "name": "go,pause......",
                     "arg1": "<value>",
                     "arg2": "<value>"
                 },
@@ -102,8 +102,8 @@ This section defines the message initiated by the car unit. A car can tell anoth
 ```json
 {
     "car_car": {
-        "task":{
-            "action": "go,pause......",
+        "action":{
+            "name": "go,pause......",
             "arg1": "<value>",
             "arg2": "<value>"
         },
