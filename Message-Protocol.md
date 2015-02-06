@@ -94,3 +94,5 @@ The following messages are the job messages. The format is presented below:
 }
 ```
 To end the batch message transmission, an "end message" have to be sent, which means the "content" value should be "end" in the "batch" section.
+
+## Car
