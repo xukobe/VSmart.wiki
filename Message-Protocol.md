@@ -10,20 +10,18 @@ All the message are in JSON format.
 The Monitor-Car messages should be under "monitor_car" header.
 ```json
 {
-    "monitor_car": {
-        "source": "<car_id> or monitor",
-        "dest": "<car_id> or Monitor",
-    }
+    "source": "<car_id> or monitor",
+    "dest": "<car_id> or Monitor",
+    "type": "monitor_car"
 }
 ```
 
 All the Car-Car messages should be under "car_car" attribute.
 ```json
 {
-    "car_car": {
-        "source": "<car_id>",
-        "dest": "<car_id>"
-    }
+    "source": "<car_id>",
+    "dest": "<car_id>",
+    "type": "car_car"
 }
 ```
 
