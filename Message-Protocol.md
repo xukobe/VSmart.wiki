@@ -82,9 +82,11 @@ The following messages are the job messages. The format is presented below:
         "batch": {
             "content": "job",
             "job": {
-                "action": "forward,backward,pause......",
-                "arg1": "<value>",
-                "arg2": "<value>",
+                "cmd":{
+                    "action": "go,pause......",
+                    "arg1": "<value>",
+                    "arg2": "<value>"
+                },
                 "time": "<value>"
             }
         }
@@ -96,3 +98,19 @@ To end the batch message transmission, an "end message" have to be sent, which m
 ###Car Unit to Monitor Unit
 
 ## Car_Car Type
+This section defines the message initiated by the car unit. A car can tell another car or all cars about its car information
+```json
+{
+    "car_car": {
+        "cmd":{
+            "action": "go,pause......",
+            "arg1": "<value>",
+            "arg2": "<value>"
+        }
+        "coor":{
+            "x": "<value>"
+            "y": "<value>"
+        }
+    }
+}
+```
