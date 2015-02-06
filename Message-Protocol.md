@@ -39,8 +39,8 @@ A monitor unit can configure the car unit by sending the car settings message.
     "monitor_car": {
         "settings": [
             {
-                "content": "follow,lead,freestyle......",
-                "args": []
+                "name": "",
+                "value": ""
             }
         ]
     }
