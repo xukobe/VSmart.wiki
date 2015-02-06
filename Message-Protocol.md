@@ -39,8 +39,8 @@ A monitor unit can configure the car unit by sending the car settings message.
     "monitor_car": {
         "settings": [
             {
-                "name": "",
-                "value": ""
+                "name": "style",
+                "value": "follow, lead, free"
             }
         ]
     }
@@ -54,7 +54,7 @@ A monitor unit can send a command message to car unit. See the format below:
 {
     "monitor_car": {
         "command": {
-            "content": "to_safe_mode,to_full_mode,restart......",
+            "name": "safe_mode,full_mode,restart......",
             "args": []
         }
     }
