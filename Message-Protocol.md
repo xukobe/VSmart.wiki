@@ -68,7 +68,7 @@ A car unit can process a series of jobs on iRobot without manual intervention. T
 {
     "monitor_car": {
         "batch": {
-            "content": "start,end or job"
+            "flow": "start,end or job"
         }
     }
 }
@@ -80,7 +80,7 @@ The following messages are the job messages. The format is presented below:
 {
     "monitor_car": {
         "batch": {
-            "content": "job",
+            "flow": "job",
             "job": {
                 "action":{
                     "name": "go,pause......",
