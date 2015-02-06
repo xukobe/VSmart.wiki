@@ -106,9 +106,9 @@ This section defines the message initiated by the car unit. A car can tell anoth
             "action": "go,pause......",
             "arg1": "<value>",
             "arg2": "<value>"
-        }
+        },
         "coor":{
-            "x": "<value>"
+            "x": "<value>",
             "y": "<value>"
         }
     }
