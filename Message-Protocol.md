@@ -109,7 +109,8 @@ This section defines the message initiated by the car unit. A car can tell anoth
         },
         "coor":{
             "x": "<value>",
-            "y": "<value>"
+            "y": "<value>",
+            "radian":"<value>"
         }
     }
 }
