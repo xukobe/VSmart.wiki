@@ -1,27 +1,19 @@
 # DSRC Message protocol:
 
-This protocol defines the two types of messages:
+This protocol defines the three types of messages:
 
 1. Monitor-Car: Message transmitted between monitor unit and car unit.
 2. Car-Car: Message transmitted between car units.
+3. Customized: User-defined message.
 
 All the message are in JSON format.
 
-The Monitor-Car messages should be under "monitor_car" header.
+Common attributes
 ```json
 {
     "source": "<car_id> or monitor",
     "destination": "<car_id> or Monitor",
-    "type": "monitor_car"
-}
-```
-
-All the Car-Car messages should be under "car_car" attribute.
-```json
-{
-    "source": "<car_id>",
-    "destition": "<car_id>",
-    "type": "car_car"
+    "type": "monitor_car, car_car or customized" 
 }
 ```
 
@@ -112,6 +104,16 @@ This section defines the message initiated by the car unit. A car can tell anoth
             "y": "<value>",
             "radian":"<value>"
         }
+    }
+}
+```
+
+## Customized Type:
+```json
+{
+    "Customized": {
+        "<User-defined>": "<Value>",
+        "...": "..."
     }
 }
 ```
