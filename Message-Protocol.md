@@ -111,7 +111,7 @@ This section defines the message initiated by the car unit. A car can tell anoth
 ## Customized Type:
 ```json
 {
-    "Customized": {
+    "customized": {
         "<User-defined>": "<Value>",
         "...": "..."
     }
