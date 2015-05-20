@@ -1,1 +1,1 @@
-#Write a plugin for VSmart
+#Plugin
