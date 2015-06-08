@@ -31,3 +31,5 @@ The unit has four mode: free, lead, follow and customized. Free mode allows the 
 In VSmart, user can customize the system with some new features. These features can be added as plugin. 
 
 A plugin has three components, customized event, customized executor and customized receiver. The components can be developed in Python.
+
+### Unit Config:
