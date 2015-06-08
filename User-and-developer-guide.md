@@ -28,3 +28,4 @@ In the system, we use [iRobot Create](http://www.irobot.com/filelibrary/pdfs/hrd
 The unit has four mode: free, lead, follow and customized. Free mode allows the user to control the vehicle. Lead mode is similar to free mode, the only difference is that it sends the vehicle leading information to the following vehicle. Follow mode allow the vehicle to follow the action of the leading vehicle. Use the "set target" to set the leading vehicle. The customized mode allows the unit perform the actions defined by plugin. The customized mode usually is used with plugin.
 
 ### <a name="plugin"></a>Plugin:
+In VSmart, user can customize the system with some new features. These features can be added as plugin. 
