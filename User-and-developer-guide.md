@@ -75,3 +75,5 @@ Port = /dev/ttyUSB0
 **Socket** section defines the port to use between transceiver and unit system.
 
 **iRobot** defines the port used by iRobot Create.
+
+## The VSmart unit can be used with [VSmart Console](https://github.com/xukobe/VSmart_Console)
