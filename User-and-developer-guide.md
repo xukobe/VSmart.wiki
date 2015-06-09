@@ -62,3 +62,16 @@ PortNumber = 10124
 [iRobot]
 Port = /dev/ttyUSB0
 ```
+**CarID** is unique for a vehicle. Each VSmart unit has a different ID.
+
+**MiniInterval** is the interval for background thread, which includes the actions such as sending basic vehicle message, executing customized executor.
+
+**Plugin** section declares whether to use these three components.
+
+**Message** section is disabled.
+
+**Mode** section indicates the initial mode
+
+**Socket** section defines the port to use between transceiver and unit system.
+
+**iRobot** defines the port used by iRobot Create.
