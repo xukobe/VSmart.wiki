@@ -33,3 +33,32 @@ In VSmart, user can customize the system with some new features. These features 
 A plugin has three components, customized event, customized executor and customized receiver. The components can be developed in Python.
 
 ### Unit Config:
+The system allow user to setup the configuration. The configuration file, unit_config.ini, is in the Controller_Module directory. 
+It includes the following sections and attributes:
+```
+[CarInfo]
+CarID = Car2
+
+[UnitSetting]
+# in second
+MiniInterval = 0.1
+
+[Plugin]
+CustomizedEvent = No
+CustomizedExecutor = No
+CustomizedReceiver = Yes
+
+[Message]
+SendCarCar = Yes
+SendCustomized = No
+
+[Mode]
+#Lead:1, Follow:2, Free:3, Customized:4
+InitialMode = 3
+
+[Socket]
+PortNumber = 10124
+
+[iRobot]
+Port = /dev/ttyUSB0
+```
