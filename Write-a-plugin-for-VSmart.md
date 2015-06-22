@@ -7,7 +7,6 @@ Generally, a plugin has three different modules: customized event, customized re
 A customized event is an event type designed and created by the users. A user can add new fields to the customized event. A customized event can be sent by customized executor and received by customized receiver. In general, the development of customized event comes up with the corresponding customized executor and receiver. A customized event class should extend the class _**Event**_ from _**Event_Module.DSRC_Event**_. The subclass should implement function _**__init__()**_ and _**self_parse()**_. The following code is an example of a customized event:
 
 ```python
-# Must implement
 # DSRC_Plugins/DSRC_Plugin_Cross_Event.py
 class CustomizedEvent(Event):
     def __init__(self):
