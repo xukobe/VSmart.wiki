@@ -31,3 +31,4 @@ class CustomizedEvent(Event):
             if do_it is not None:
                 self.do_it = self.msg_obj["do"]
 ```
+The message in the air is in JSON format. Usually, customized executor generates the corresponding JSON message and the receiver uses **self\_parse** function to  parse the message.
