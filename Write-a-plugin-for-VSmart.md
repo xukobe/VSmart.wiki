@@ -4,7 +4,7 @@ In VSmart, the user can add some customized functions.
 Generally, a plugin has three different modules: customized event, customized receiver, customized executor.
 
 ## Customized event
-A customized event is an event type designed and created by the users. A user can add new fields to the customized event. A customized event can be sent by customized executor and received by customized receiver. In general, the development of customized event comes up with the corresponding customized executor and receiver. A customized event class should extend the class _**Event**_ from _**Event_Module.DSRC_Event**_. The subclass should implement function * __init__() * and *self_parse()*. The following code is an example of a customized event:
+A customized event is an event type designed and created by the users. A user can add new fields to the customized event. A customized event can be sent by customized executor and received by customized receiver. In general, the development of customized event comes up with the corresponding customized executor and receiver. A customized event class should extend the class _**Event**_ from _**Event_Module.DSRC_Event**_. The subclass should implement function * \_\_init\_\_() * and *self\_parse()*. The following code is an example of a customized event:
 
 ```python
 # DSRC_Plugins/DSRC_Plugin_Cross_Event.py
