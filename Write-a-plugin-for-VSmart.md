@@ -34,3 +34,6 @@ class CustomizedEvent(Event):
 The message in the air is in JSON format. Usually, customized executor generates the corresponding JSON message and the receiver uses **self\_parse** function to  parse the message.
 
 ## Customized Executor
+The implementation of customized executor contains two important functions: **execute(dsrc\_unit)** and **customized\_cmd(dsrc\_unit, user\_input)**. If the plugin is used, the **execute(dsrc\_unit)** will be executed periodically. **customized\_cmd(dsrc\_unit, user\_input)** implements the customized commands which will be used for user interaction. 
+
+## Customized Receiver
