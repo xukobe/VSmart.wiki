@@ -31,9 +31,42 @@ class CustomizedEvent(Event):
             if do_it is not None:
                 self.do_it = self.msg_obj["do"]
 ```
+
 The message in the air is in JSON format. Usually, customized executor generates the corresponding JSON message and the receiver uses **self\_parse** function to  parse the message.
 
 ## Customized Executor
 The implementation of customized executor contains two important functions: **execute(dsrc\_unit)** and **customized\_cmd(dsrc\_unit, user\_input)**. If the plugin is used, the **execute(dsrc\_unit)** will be executed periodically. **customized\_cmd(dsrc\_unit, user\_input)** implements the customized commands which will be used for user interaction. 
 
 ## Customized Receiver
+When plugin is enabled, the received message will be handled by customized receiver. The implementation of customized receiver is to parse and handle the received message.
+
+In the customized receiver, the function **customized\_event\_handler(dsrc\_unit, event)** must be implemented.
+
+## Configuration:
+A plugin is composed of three components. The configuration file of the plugin should indicate the name of the components. 
+
+Here is an example of the configuration file:
+```python
+# There are three section for this file: CustomizedEvent, CustomizedSender, CustomizedReceiver
+# Each section has three options, DirectoryPath, FileName and ModuleName
+[CustomizedEvent]
+#DirectoryPath = /home/xuepeng/plugins/
+DirectoryPath = ./
+FileName = DSRC_Plugin_Lane_Event.py
+ModuleName = DSRC_Plugin_Lane_Event
+
+[CustomizedExecutor]
+#DirectoryPath = /home/xuepeng/plugins/
+DirectoryPath = ./
+FileName = DSRC_Plugin_Lane_Executor.py
+ModuleName = DSRC_Plugin_Lane_Executor
+
+[CustomizedReceiver]
+#DirectoryPath = /home/xuepeng/plugins/
+DirectoryPath = ./
+FileName = DSRC_Plugin_Lane_Receiver_New.py
+ModuleName = DSRC_Plugin_Lane_Receiver_New
+```
+
+## Examples:
+There are a few examples of plugin implemented in the _**DSRC\_Plugins**_ module.
